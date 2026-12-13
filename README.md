@@ -37,13 +37,13 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ```bash
 # 安装依赖
-pnpm install
+npm install
 
 # 启动开发服务
-pnpm dev
+npm run dev
 
 # 构建生产版本
-pnpm build
+npm run build
 ```
 
 ## 使用说明
